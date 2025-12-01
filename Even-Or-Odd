@@ -1,0 +1,21 @@
+# Write a Python program that takes a number from the user, and uses a function to determine whether the number is even or odd
+
+# First, we define the function that will check whether the number is even or odd:
+
+def check(number):
+    if number % 2 == 0:
+        print("The number is even")
+    elif number % 2 == 1:
+        print("The number is odd")
+    elif number == 0:
+        print("Zero is neither even nor odd")
+    else:
+        print("ERROR: PLEASE INPUT A NUMBER")
+
+# Now, for the main program, we initialize the variable 'number':
+
+number = int(input("Enter a number: "))
+
+# Finally, we call the function:
+
+check(number)
